@@ -1,3 +1,5 @@
+import type { ReactNode } from "react";
+
 export default function ImageDetails({
   title,
   description,
@@ -6,7 +8,7 @@ export default function ImageDetails({
   imageClassName = "",
 }: {
   title: string;
-  description: string;
+  description: ReactNode;
   image: string;
   className?: string;
   imageClassName?: string;
@@ -14,7 +16,7 @@ export default function ImageDetails({
   const isVideo = image.endsWith(".mp4");
 
   return (
-    <div className={`mx-auto flex w-full flex-row items-center color-red gap-8 py-4 ${className}`}>
+    <div className={`mx-auto flex w-full flex-row items-center gap-8 py-4 ${className}`}>
       <div className="w-full">
         {isVideo ? (
           <video

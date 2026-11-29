@@ -592,11 +592,6 @@ h4 .sidebar-link[aria-current="true"] {
   gap: 4rem;
 }
 
-.project-content h3,
-.project-content p {
-  max-width: 42rem;
-}
-
 .section-copy {
   display: flex;
   flex-direction: column;

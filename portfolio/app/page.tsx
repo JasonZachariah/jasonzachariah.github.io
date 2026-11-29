@@ -52,7 +52,7 @@ export default function Page() {
         }}
       />
       <main id="main-content" tabIndex={-1}>
-        <div className="container grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="container grid grid-cols-1 md:grid-cols-2 gap-8">
           <div id="panel-intro" className="mb-12 mt-4 flex flex-col gap-4 md:sticky md:top-4 md:self-start">
             <p className="header">Previous Web Developer @ <a href="https://www.ontario.ca/page/ministry-education" className="pagelink" target="_blank" rel="noopener noreferrer">Ministry of Education</a></p>
             <h1>
@@ -66,7 +66,7 @@ export default function Page() {
               <a href="https://www.linkedin.com/in/jasontzachariah/" target="_blank" rel="noopener noreferrer" className="pagelink">LinkedIn</a>
             </div>
             <div className="pt-4">
-              <p className="header">My Philosophy</p>
+            
               <p>
                 Working as a product designer and after-school coding teacher for <b>3 years</b> now, I have watched
                 how technologies have evolved over time and how they impact the next generation. With the rise of
@@ -76,6 +76,10 @@ export default function Page() {
               </p>
               <div className="work-exp pt-4">
                 <p className="header">My Experience</p>
+                <div className="work-exp-row header-border">
+                  <h3>Student Ambassador @ Adobe</h3>
+                  <h4 className="work-exp-date">Sep 2026–Present</h4>
+                </div>
                 <div className="work-exp-row header-border">
                   <h3>Web Developer @ Ministry of Education</h3>
                   <h4 className="work-exp-date">May 2026–Present</h4>

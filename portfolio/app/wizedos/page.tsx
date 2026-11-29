@@ -32,25 +32,12 @@ export default function Page() {
         <section className="container project-with-sidebar">
           <Sidebar anchorLinks={["Context", "Initial Notes", "Creating the Flows", "Reflection"]} />
 
-          <div id="project-content" className="project-content mt-8 flex w-full flex-col gap-16">
-            <div className="flex flex-col gap-2 full">
-              <h1>WizEdOS</h1>
-              <h2>A redesign for the WizEdOS platform</h2>
-            </div>
-
-            <div className="flex flex-col gap-4" id="context">
-              <p className="header !mb-0">Context</p>
-              <div className="flex flex-col gap-4 content-width">
-                <p className="quote-lg">
-                  <a className="underlinelink" href="https://www.wizedos.com/">
-                    WizEdOS
-                  </a>
-                  , an all-in-one learning platform for STEM educators, needed a visual refresh because the site failed to communicate the value of the service and was out of step with where the product needed to go.
-                </p>
-              </div>
-            </div>
-
+          <div id="project-content" className="project-content mt-4 flex w-full flex-col gap-16">
             <div className="child flex flex-col gap-4">
+              <div className="flex flex-col gap-2 full">
+                <h1>WizEdOS</h1>
+                <h2>A redesign for the WizEdOS platform</h2>
+              </div>
               <video className="image2 greyborder full aspect-16/9 object-contain" preload="auto" autoPlay muted playsInline>
                 <source src="/images/wizedos/Header.mp4" type="video/mp4" />
               </video>
@@ -74,9 +61,17 @@ export default function Page() {
                   <p>Figma, Jitter, Webflow</p>
                 </div>
               </div>
-              <div className="role-note">
-                <p className="header !mb-0">Role</p>
-                <p>Web designer. I set a new direction for the site so it could communicate the value of the service.</p>
+              <div className="flex flex-col gap-4" id="context">
+                <p className="header !mb-0">Context</p>
+                <div className="flex flex-col gap-4 content-width">
+                  <p className="quote-lg">
+                    <a className="underlinelink" href="https://www.wizedos.com/">
+                      WizEdOS
+                    </a>
+                    , an all-in-one learning platform for STEM educators, needed a visual refresh because the site failed
+                    to communicate the value of the service and was out of step with where the product needed to go.
+                  </p>
+                </div>
               </div>
             </div>
 
@@ -118,9 +113,10 @@ export default function Page() {
                     <div className="section-copy-body space-y-4">
                       <p>
                         To get a clearer idea of how to structure the website that would satisfy the client, I had them
-                        &quot;pitch&quot; me the WizEdOS service as if I were another business. Using this method, I was
-                        able to identify natural ways to group content, taking notes on major points and structuring them
-                        based on how the client explained the platform.
+                        &quot;pitch&quot; me the WizEdOS service as if I were another business.
+                        <br /><br />
+                        Using this method, I was able to identify natural ways to group content, taking notes on major
+                        points and structuring them based on how the client explained the platform.
                       </p>
                       <p>
                         This process allowed us to find what aspects of the website needed to be added, and how we should
@@ -144,8 +140,10 @@ export default function Page() {
                     <div className="section-copy-body space-y-4">
                       <p>
                         For the first flow, this was achieved by adding a CTA button in both the hero section and the
-                        navigation bar. This opened a pop-up modal, allowing users to access the booking flow easily
-                        without disrupting the user&apos;s flow the way it did before.
+                        navigation bar.
+                        <br /><br />
+                        This opened a pop-up modal, allowing users to access the booking flow easily without disrupting
+                        the user&apos;s flow the way it did before.
                       </p>
                     </div>
                   </div>

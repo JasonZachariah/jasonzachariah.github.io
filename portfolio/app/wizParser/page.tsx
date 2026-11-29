@@ -1,6 +1,12 @@
-import ImageDetails from "@/components/ImageDetails";
 import Notes from "@/components/Notes";
 import Sidebar from "@/components/Sidebar";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -33,24 +39,12 @@ export default function Page() {
         <section className="container project-with-sidebar">
           <Sidebar anchorLinks={["Context", "Challenge", "Solution", "Final Products", "Reflection"]} />
 
-          <div id="project-content" className="project-content mt-8 flex w-full flex-col gap-16">
-            <div className="flex flex-col gap-2 full">
-              <h1>Wiz Parser</h1>
-              <h2>A design system to reduce developers&apos; headaches.</h2>
-            </div>
-
-            <div className="flex flex-col gap-4" id="context">
-              <p className="header !mb-0">Context</p>
-              <div className="flex flex-col gap-4 content-width">
-                <p className="quote-lg">
-                  Wiz Parser, an online teaching platform, used AI-generated elements that were then copied and pasted
-                  into the codebase, creating a lot of inconsistency and bugs in the codebase, and a lot of time was
-                  spent on reprompting the AI to generate new elements.
-                </p>
-              </div>
-            </div>
-
+          <div id="project-content" className="project-content mt-4 flex w-full flex-col gap-16">
             <div className="child flex flex-col gap-4">
+              <div className="flex flex-col gap-2 full">
+                <h1>Wiz Parser</h1>
+                <h2>A design system to reduce developers&apos; headaches.</h2>
+              </div>
               <img className="image2 greyborder full aspect-16/9 object-contain" src="/images/wizparser/Header.gif" alt="Wiz Parser header" />
               <div className="flex flex-col gap-4 md:flex-row md:justify-between full [&_p]:!mb-0">
                 <div>
@@ -72,9 +66,15 @@ export default function Page() {
                   <p>Figma, User Research, User Testing, JSON File Systems</p>
                 </div>
               </div>
-              <div className="role-note">
-                <p className="header !mb-0">Role</p>
-                <p>I was in charge of the design and development of the Wiz Parser design system, testing with the developers and iterating on the design system until it was ready for production.</p>
+              <div className="flex flex-col gap-4" id="context">
+                <p className="header !mb-0">Context</p>
+                <div className="flex flex-col gap-4 content-width">
+                  <p className="quote-lg">
+                    Wiz Parser, an online teaching platform, used AI-generated elements that were then copied and pasted
+                    into the codebase, creating a lot of inconsistency and bugs in the codebase, and a lot of time was
+                    spent on reprompting the AI to generate new elements.
+                  </p>
+                </div>
               </div>
             </div>
 
@@ -120,9 +120,12 @@ export default function Page() {
                     <h3>Perfecting handoff</h3>
                     <div className="section-copy-body space-y-4">
                       <p>
-                        Previously, we had hourly check-ups, which caused a disconnect in the design process. However, due
-                        to our short time span, both the developer and I had to change how we were communicating. We switched
-                        to Loom, enabling real-time visual updates without interrupting our workflow.
+                        Previously, we had hourly check-ups, which caused a disconnect in the design process.
+                        <br /><br />
+                        However, due to our short time span, both the developer and I had to change how we were
+                        communicating.
+                        <br /><br />
+                        We switched to Loom, enabling real-time visual updates without interrupting our workflow.
                       </p>
                     </div>
                   </div>
@@ -191,21 +194,42 @@ export default function Page() {
                   </div>
                 </div>
               </div>
-              <ImageDetails
-                title="Typography"
-                description="Previously, type styles were not defined, which led to elements having no consistent style. To solve this, typography guidelines were created from the existing fonts—Montserrat and Shantell Sans—so every element could share one style."
-                image="/images/wizparser/Typography.png"
-              />
-              <ImageDetails
-                title="Colours"
-                description="The primary and neutral palettes were defined using the Radix color system, allowing for straightforward integration into the Parser's code that would work in both light and dark modes. Naming conventions were based on JSON file systems, allowing easy implementation into the development codebase."
-                image="/images/wizparser/DesignTokenBeforeAndAfter.png"
-              />
-              <ImageDetails
-                title="Spacing"
-                description="Developing a consistent style for padding and margins was crucial across both mobile and desktop screens. These spacings were based on the 4-point system, so developers could refer to them when building new elements."
-                image="/images/wizparser/Sizing_Guidlines.png"
-              />
+              <Carousel opts={{ loop: true }} className="w-full">
+                <CarouselContent className="ml-0">
+                  <CarouselItem className="pl-0 basis-full">
+                    <div className="flex w-full flex-col gap-4 py-4">
+                      <h3>Typography</h3>
+                      <img
+                        className="greyborder block w-full h-auto"
+                        src="/images/wizparser/Typography.png"
+                        alt="Typography"
+                      />
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem className="pl-0 basis-full">
+                    <div className="flex w-full flex-col gap-4 py-4">
+                      <h3>Colours</h3>
+                      <img
+                        className="greyborder block w-full h-auto"
+                        src="/images/wizparser/Colours.png"
+                        alt="Colours"
+                      />
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem className="pl-0 basis-full">
+                    <div className="flex w-full flex-col gap-4 py-4">
+                      <h3>Spacing</h3>
+                      <img
+                        className="greyborder block w-full h-auto"
+                        src="/images/wizparser/Sizing_Guidlines.png"
+                        alt="Spacing"
+                      />
+                    </div>
+                  </CarouselItem>
+                </CarouselContent>
+                <CarouselPrevious className="left-0 top-auto bottom-4 translate-y-0" />
+                <CarouselNext className="left-10 top-auto bottom-4 translate-y-0" />
+              </Carousel>
             </div>
 
             <div className="space-y-4" id="final-products">
@@ -219,11 +243,7 @@ export default function Page() {
                     </div>
                   </div>
                 
-                <img
-                  className="greyborder my-4 full aspect-16/9 object-contain"
-                  src="/images/wizparser/FinalScreens.png"
-                  alt="Final Wiz Parser screens at desktop and mobile breakpoints"
-                />
+               
                 <p className="caption-sm">Desktop and Mobile Breakpoints</p>
                 <div className="grid grid-cols-1 gap-4 md:grid-cols-2 full">
                   <div className="space-y-2">
@@ -262,8 +282,11 @@ export default function Page() {
                     <h3>What I learned</h3>
                     <div className="section-copy-body space-y-4">
                       <p>
-                        This project was a great learning experience for me. I was able to work with a team to create a
-                        design system that would be easy to use and understand. Here are a few of the things I learned:
+                        This project was a great learning experience for me.
+                        <br /><br />
+                        I was able to work with a team to create a design system that would be easy to use and understand.
+                        <br /><br />
+                        Here are a few of the things I learned:
                       </p>
                       <Notes
                         items={[

@@ -35,24 +35,12 @@ export default function Page() {
             anchorLinks={["Context", "Initial Research", "Solution", "Ideation Process", "User Feedback", "Next Steps"]}
           />
 
-          <div id="project-content" className="project-content mt-8 flex w-full flex-col gap-16">
-            <div className="flex flex-col gap-2 full">
-              <h1>DESNbook</h1>
-              <h2>Concept for an all-in-one dashboard that allows design students to plan their degrees.</h2>
-            </div>
-
-            <div className="flex flex-col gap-4" id="context">
-              <p className="header !mb-0">Context</p>
-              <div className="flex flex-col gap-4 content-width">
-                <p className="quote-lg">
-                  Planning a DESN degree meant mapping a 120-credit program by hand, pulling requirements from
-                  several places, and checking again and again that nothing was missing.
-                </p>
-               
-              </div>
-            </div>
-
+          <div id="project-content" className="project-content mt-4 flex w-full flex-col gap-16">
             <div className="child flex flex-col gap-4">
+              <div className="flex flex-col gap-2 full">
+                <h1>DESNbook</h1>
+                <h2>Concept for an all-in-one dashboard that allows design students to plan their degrees.</h2>
+              </div>
               <video className="image2 greyborder full aspect-16/9 object-contain" preload="auto" autoPlay loop muted playsInline>
                 <source src="/images/handbook/addandfilterfinal.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
@@ -77,9 +65,14 @@ export default function Page() {
                   <p>Figma, Jitter, User Research, User Testing</p>
                 </div>
               </div>
-              <div className="role-note">
-                <p className="header !mb-0">Role</p>
-                <p>This was a solo project, where I researched how students plan their degrees and designed the dashboard to help them do so.</p>
+              <div className="flex flex-col gap-4" id="context">
+                <p className="header !mb-0">Context</p>
+                <div className="flex flex-col gap-4 content-width">
+                  <p className="quote-lg">
+                    Planning a DESN degree meant mapping a 120-credit program by hand, pulling requirements from several
+                    places, and checking again and again that nothing was missing.
+                  </p>
+                </div>
               </div>
             </div>
 
@@ -93,8 +86,10 @@ export default function Page() {
                     </h3>
                     <div className="section-copy-body space-y-4">
                       <p>
-                        This helped me understand their experiences when planning their degrees. I asked a mix of
-                        qualitative and quantitative questions to pinpoint what made course planning difficult.
+                        This helped me understand their experiences when planning their degrees.
+                        <br /><br />
+                        I asked a mix of qualitative and quantitative questions to pinpoint what made course planning
+                        difficult.
                       </p>
                       <p>Based on these interviews, here are the major pain points identified:</p>
                     </div>
@@ -160,9 +155,11 @@ export default function Page() {
                     <div className="section-copy-body space-y-4">
                       <p>
                         I analyzed the three most common tools design students use to plan their degrees, focusing on
-                        their strengths and weaknesses. While each app had one or two strong core features, none supported
-                        the full journey needed. This reinforced survey feedback about the frustration of switching
-                        between multiple platforms.
+                        their strengths and weaknesses.
+                        <br /><br />
+                        While each app had one or two strong core features, none supported the full journey needed.
+                        <br /><br />
+                        This reinforced survey feedback about the frustration of switching between multiple platforms.
                       </p>
                     </div>
                   </div>
@@ -217,6 +214,7 @@ export default function Page() {
                       <p>
                         The current design journey is made of three separate flows: one for checking degree
                         requirements, one for checking availability of courses, and one for plotting their timetables.
+                        <br /><br />
                         This split-up system creates potential for miscommunication and a chance for students to fail to
                         maintain degree requirements.
                       </p>
@@ -252,8 +250,10 @@ export default function Page() {
                     <div className="section-copy-body space-y-4">
                       <p>
                         Based on my research, I developed a mid-fidelity prototype that addressed the revised user
-                        journey, consolidating all major flows into a single dashboard. The dashboard used a central
-                        sidebar system to allow users to navigate between their different flows.
+                        journey, consolidating all major flows into a single dashboard.
+                        <br /><br />
+                        The dashboard used a central sidebar system to allow users to navigate between their different
+                        flows.
                       </p>
                     </div>
                   </div>
@@ -298,12 +298,28 @@ export default function Page() {
               </div>
               <ImageDetails
                 title="Course Card Design"
-                description="User testing showed that course cards lacked clarity and essential details, such as when a course was offered. Based on feedback, I redesigned the cards with clearer organization and added labels to show which requirements each course fulfills."
+                description={
+                  <>
+                    User testing showed that course cards lacked clarity and essential details, such as when a course was
+                    offered.
+                    <br /><br />
+                    Based on feedback, I redesigned the cards with clearer organization and added labels to show which
+                    requirements each course fulfills.
+                  </>
+                }
                 image="/images/handbook/desnbookcard.png"
               />
               <ImageDetails
                 title="Suggestion Sidebar"
-                description="Users wanted the sidebar to be more functional. Early versions displayed only credit totals without actionable suggestions. The improved version includes recommendations and quick fixes students can apply with one click."
+                description={
+                  <>
+                    Users wanted the sidebar to be more functional.
+                    <br /><br />
+                    Early versions displayed only credit totals without actionable suggestions.
+                    <br /><br />
+                    The improved version includes recommendations and quick fixes students can apply with one click.
+                  </>
+                }
                 image="/images/handbook/sidebarimage.png"
               />
             </div>
@@ -317,8 +333,10 @@ export default function Page() {
                     <div className="section-copy-body space-y-4">
                       <p>
                         Since users wouldn&apos;t transition to a new platform immediately, a sync function with existing
-                        systems would improve productivity. Making DESNbook the central hub for planning would speed up
-                        workflows and reduce human error when cross-referencing resources.
+                        systems would improve productivity.
+                        <br /><br />
+                        Making DESNbook the central hub for planning would speed up workflows and reduce human error when
+                        cross-referencing resources.
                       </p>
                     </div>
                   </div>
