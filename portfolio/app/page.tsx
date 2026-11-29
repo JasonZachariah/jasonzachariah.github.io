@@ -82,7 +82,7 @@ export default function Page() {
                 </div>
                 <div className="work-exp-row header-border">
                   <h3>Web Developer @ Ministry of Education</h3>
-                  <h4 className="work-exp-date">May 2026–Present</h4>
+                  <h4 className="work-exp-date">May 2026–Sep 2026</h4>
                 </div>
                 <div className="work-exp-row header-border">
                   <h3>UX/UI Designer @ WizRobotics</h3>
