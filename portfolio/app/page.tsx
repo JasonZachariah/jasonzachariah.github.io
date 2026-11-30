@@ -54,8 +54,7 @@ export default function Page() {
       <main id="main-content" tabIndex={-1}>
         <div className="container grid grid-cols-1 md:grid-cols-2 gap-8">
           <div id="panel-intro" className="mb-12 mt-4 flex flex-col gap-4 md:sticky md:top-4 md:self-start">
-            <p className="header">Previous Web Developer @ <a href="https://www.ontario.ca/page/ministry-education" className="pagelink" target="_blank" rel="noopener noreferrer">Ministry of Education</a></p>
-            <h1>
+             <h1>
               Jason Zachariah is a product designer looking to bridge the gap between designers and developers
               <img src="/jzlogdark.png" alt="" className="hero-inline-logo" width={48} height={48} decoding="async" />
             </h1>
