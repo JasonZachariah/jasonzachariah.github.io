@@ -60,7 +60,7 @@ export default function Page() {
             </h1>
             <h2>
             You can find him on <a href="https://www.instagram.com/jasonz.design/" target="_blank" rel="noopener noreferrer" className="pagelink">Instagram </a> 
-             and <a href="https://www.linkedin.com/in/jasontzachariah/" target="_blank" rel="noopener noreferrer" className="pagelink">LinkedIn, </a>
+             and <a href="https://www.linkedin.com/in/jasontzachariah/" target="_blank" rel="noopener noreferrer" className="pagelink">LinkedIn</a>, 
              or send him an <a href="mailto:jasontzachariah@gmail.com" className="pagelink">email</a>.
             </h2>
         
