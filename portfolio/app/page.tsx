@@ -58,21 +58,15 @@ export default function Page() {
               Jason Zachariah is a product designer looking to bridge the gap between designers and developers
               <img src="/jzlogdark.png" alt="" className="hero-inline-logo" width={48} height={48} decoding="async" />
             </h1>
-            <div className="flex  gap-4">
-              <p className="header">Socials:</p>
-              <a href="https://github.com/JasonZachariah" target="_blank" rel="noopener noreferrer" className="pagelink">GitHub</a>
-              <a href="https://www.instagram.com/jasonz.design/" target="_blank" rel="noopener noreferrer" className="pagelink">Instagram</a>
-              <a href="https://www.linkedin.com/in/jasontzachariah/" target="_blank" rel="noopener noreferrer" className="pagelink">LinkedIn</a>
-            </div>
+            <h2>
+            You can find him on <a href="https://www.instagram.com/jasonz.design/" target="_blank" rel="noopener noreferrer" className="pagelink">Instagram </a> 
+             and <a href="https://www.linkedin.com/in/jasontzachariah/" target="_blank" rel="noopener noreferrer" className="pagelink">LinkedIn, </a>
+             or send him an <a href="mailto:jasontzachariah@gmail.com" className="pagelink">email</a>.
+            </h2>
+        
             <div className="pt-4">
             
-              <p>
-                Working as a product designer and after-school coding teacher for <b>3 years</b> now, I have watched
-                how technologies have evolved over time and how they impact the next generation. With the rise of
-                emergent technology, including AI, we often move too quickly without considering long-term effects.
-                My approach is not to dissuade these technologies from existing, but to design thoughtful ways for
-                them to fit into everyday life.
-              </p>
+           
               <div className="work-exp pt-4">
                 <p className="header">My Experience</p>
                 <div className="work-exp-row header-border">

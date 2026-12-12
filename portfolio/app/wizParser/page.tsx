@@ -278,9 +278,9 @@ export default function Page() {
               <p className="header">Reflection</p>
               <div className="space-y-4 content-width">
                 
-                  <div className="section-copy">
+                  <div className="section-copy md:!flex-col">
                     <h3>What I learned</h3>
-                    <div className="section-copy-body space-y-4">
+                    <div className="section-copy-body w-full space-y-4">
                       <p>
                         This project was a great learning experience for me.
                         <br /><br />

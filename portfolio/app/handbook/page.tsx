@@ -342,7 +342,7 @@ export default function Page() {
                   </div>
                   <div className="section-copy">
                     <h3>Reflection</h3>
-                    <div className="section-copy-body space-y-4">
+                    <div className="section-copy-body w-full space-y-4">
                       <Notes
                         items={[
                           {

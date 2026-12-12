@@ -672,7 +672,8 @@ h4 .sidebar-link[aria-current="true"] {
 .parent a {
   display: block;
   border-radius: var(--radius-card-lg);
-  text-decoration: none;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
   color: inherit;
 }
 
@@ -868,14 +869,19 @@ h4 .sidebar-link[aria-current="true"] {
   }
 }
 
+a,
+a.pagelink {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 0.18em;
+}
+
 .pagelink {
-  
-  text-decoration: none;
-  font-family: var(--base-font-family);
-  font-size: var(--body-size);
-  font-weight: var(--body-weight);
-  line-height: var(--body-line-height);
-  letter-spacing: var(--body-letter-spacing);
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
 }
 
 .site-header {
