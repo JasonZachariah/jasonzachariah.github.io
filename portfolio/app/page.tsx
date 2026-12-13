@@ -56,11 +56,9 @@ export default function Page() {
           <div id="panel-intro" className="mb-12 mt-4 flex flex-col gap-4 md:sticky md:top-4 md:self-start">
              <h1>
               Jason Zachariah is a product designer looking to bridge the gap between designers and developers
-              <img src="/jzlogdark.png" alt="" className="hero-inline-logo" width={48} height={48} decoding="async" />
-            </h1>
+             </h1>
             <h2>
-            You can find him on <a href="https://www.instagram.com/jasonz.design/" target="_blank" rel="noopener noreferrer" className="pagelink">Instagram </a> 
-             and <a href="https://www.linkedin.com/in/jasontzachariah/" target="_blank" rel="noopener noreferrer" className="pagelink">LinkedIn</a>, 
+            You can find him on <a href="https://www.instagram.com/jasonz.design/" target="_blank" rel="noopener noreferrer" className="pagelink">Instagram</a>&nbsp;and <a href="https://www.linkedin.com/in/jasontzachariah/" target="_blank" rel="noopener noreferrer" className="pagelink">LinkedIn</a>, 
              or send him an <a href="mailto:jasontzachariah@gmail.com" className="pagelink">email</a>.
             </h2>
         

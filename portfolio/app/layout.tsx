@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
-import { Overpass } from "next/font/google";
+import { Inclusive_Sans } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
-const overpass = Overpass({
+const inclusiveSans = Inclusive_Sans({
   subsets: ["latin"],
-  variable: "--font-overpass",
-  display: "swap",
+  variable: "--font-inclusive-sans",
+  display: "swap",  
 });
 
 const ppSansRounded = localFont({
@@ -48,8 +48,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${overpass.variable} ${ppSansRounded.variable}`}>
-      <body className={overpass.className} suppressHydrationWarning>
+    <html lang="en" className={`${inclusiveSans.variable} `}>
+      <body className={inclusiveSans.className} suppressHydrationWarning>
         <Header />
         {children}
         <Footer />
