@@ -91,7 +91,7 @@ export default function Page() {
                         I asked a mix of qualitative and quantitative questions to pinpoint what made course planning
                         difficult.
                       </p>
-                      <p>Based on these interviews, here are the major pain points identified:</p>
+                      <p>Based on this survey, here are the major pain points identified:</p>
                     </div>
                   </div>
                 
@@ -101,7 +101,7 @@ export default function Page() {
                       &ldquo;I had to pick my 2nd year courses and having to map out my picks for the next 2 years over
                       and over by hand to make sure I wasn&apos;t missing anything...&rdquo;
                     </p>
-                    <p className="caption-sm">-DESN Student, when asked about course planning challenges.</p>
+                    <p className="caption-sm">- DESN student, when asked about course planning challenges.</p>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
                   <div className="space-y-4 greyborder p-4">

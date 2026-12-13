@@ -112,7 +112,7 @@ export default function Page() {
                 />
                 <ImageDetails
                   className="!py-0"
-                  title="Context, not just a full name"
+                  title="Save and share acronyms for in-office use"
                   description={
                     <>
                       Each acronym has its own page with a definition, division, language and tags.
@@ -133,10 +133,9 @@ export default function Page() {
                   <h3>Auditing existing acronym planners</h3>
                   <p>
                     Before diving into the solution, we looked at pre-existing solutions that existed in the ministry,
-                    such as a PDF glossary, an internal list, or personal &quot;vibe coded&quot; trackers.
+                    such as a PDF glossary, an internal list, or personal &quot;vibe-coded&quot; trackers.
                     <br /><br />
-                    From these, we began to identify the major issues and pain points that we needed to address, both
-                    from a user experience and a safety standpoint.
+                    From these, we broke down where the solutions overlapped and what areas were missing.
                   </p>
                 </div>
                 <img
@@ -145,7 +144,7 @@ export default function Page() {
                   alt="Three past solutions for acronym management: an internal list, a vibe-coded tracker and a PDF glossary"
                 />
                 <div className="flex flex-col gap-4 [&_p]:!mb-0">
-                  <p>From these, we broke the major issues into 3 major pain points:</p>
+                  <p>From this breakdown, we broke the major issues into 3 major pain points:</p>
                   <Notes
                     items={[
                       "Existing methods lacked a way to stay up to date and accurate",
@@ -153,16 +152,24 @@ export default function Page() {
                       "Personal trackers lacked security and could be leaked to unauthorized users",
                     ]}
                   />
+                  <p>
+                    This analysis revealed that current methods did not address the needs of the Communication Branch,
+                    so a new solution was needed.
+                  </p>
                 </div>
                 <p className="header !mb-0" id="testing">Testing</p>
                 <div className="section-copy">
-                  <h3>Creating a secure platform that allowed for updates to be made</h3>
+                  <h3>Creating a secure platform that allowed for live updates to be made by authorized users</h3>
                   <p>
                     One of the major points with existing systems of acronym management was that they were not
-                    updatable.
+                    updatable, causing outdated PDFs to be shared that were not accurate, leading to confusion and more
+                    work for staff.
                     <br /><br />
-                    Vibe-coded trackers especially had a lot of security concerns, as the databases could be shared by
-                    sharing a link, without any password protection.
+                    Vibe-coded trackers solved the issue of live updates, but the databases used were not secure,
+                    meaning that the data could be leaked to unauthorized users and therefore couldn&apos;t be used for
+                    official purposes. These vibe-coded trackers also existed as standalone tools for users, meaning
+                    that they were not integrated into the existing systems and therefore were not as easy to use for a
+                    wide range of users.
                   </p>
                 </div>
                 <img
@@ -171,9 +178,11 @@ export default function Page() {
                   alt="Safety features of Rollodex"
                 />
                 <p>
-                  To mitigate this, an admin panel was created, allowing for the updating of the database by managers
-                  who could not only add new acronyms, but also edit and delete existing ones.
-                  <br /><br />
+                  To address these issues, Rollodex was created with two main components: a public-facing directory that
+                  allows for the searching and viewing of acronyms, and an admin panel that allows for the updating of
+                  the database by authorized users. This allowed for both the Rollodex and admin panel to be password
+                  protected, meaning that only authorized users could access the system, leaving only official users to
+                  edit the database.
                
                 </p>
                 <img
@@ -181,15 +190,15 @@ export default function Page() {
                   src="/images/rollodex/rollodex_admindiagram.png"
                   alt="Diagram of the admin panel and how it works"
                 />
-                <p>   This allowed for both the Rollodex and Admin to be password protected, meaning that only authorized
-                users could access the system.</p>
+                <p>By having two separate components, we were able to address the needs of the Communication Branch, while also ensuring that the data was secure and only accessible to authorized users. Using links, instead of a standalone tool, allowed for the Rollodex to be easily integrated into the existing systems, and for the admin panel to be easily accessible to authorized users.</p>
                 <div className="section-copy">
-                  <h3>Creating a filtering strategy</h3>
+                  <h3>Breaking down acronyms into categories for easier searching</h3>
                   <p>
                     One strategy that was used to test the filtering capabilities was a quick co-design session, where
-                    I gathered members of the branch and tested out how they personally "filtered" for acronyms they
+                    I gathered members of the branch and tested out how they personally &quot;filtered&quot; for acronyms they
                     needed to use in their work.
                   </p>
+                  
                 </div>
                 <img
                   className="greyborder full aspect-16/9 object-contain"
@@ -198,13 +207,20 @@ export default function Page() {
                 />
                 <p>
                   From this, we were able to break down the filtering capabilities into 3 major categories:
-                  ministry/branch, language, and the name of the acronym.
+                  
                   <br /><br />
+                  <Notes
+                    items={[
+                      "Ministry/branch",
+                      "Language",
+                      "Name of the acronym",
+                    ]}
+                  />
                   We also added a &quot;bookmark&quot; feature, so users could keep the acronyms they use most often one
                   click away.
                 </p>
                 <div className="section-copy">
-                  <h3>Testing inside real workdays, not in a Figma file</h3>
+                  <h3>Using live testing to merge feedback and integrate changes</h3>
                   <p>
                     Due to time constraints, and the worry of the project being &quot;left in the dust&quot; by the next
                     person, I decided to put test versions of Rollodex live on Cloudflare Pages and ask colleagues to use
@@ -219,16 +235,14 @@ export default function Page() {
                   src="/images/rollodex/cloudfare_test.png"
                   alt="Cloudflare deployment serving the live version and two test versions of Rollodex"
                 />
-                <div className="section-copy">
-                  <h3>Future-proofing for the next developer</h3>
+               {/* <div className="section-copy">
+                  <h3>Writing documentation for the next developer</h3>
                   <p>
                     Since I only had the 2 months to work on the project, I wrote documentation at three levels: how to
-                    use Rollodex, how to run the admin dashboard, and how to keep developing it.
-                    <br /><br />
-                    This gave the team a clear handoff, so the next person could pick the work up instead of starting
-                    from scratch.
+                    use Rollodex, how to run the admin dashboard, and how to keep developing it. This gave the team a clear handoff, so the next person could pick the work up instead of starting from scratch.
                   </p>
                 </div>
+                */}
               </div>
             </div>
 
@@ -236,8 +250,16 @@ export default function Page() {
               <p className="header !mb-0">Impact</p>
               <div className="flex flex-col gap-8">
                 <div className="section-copy">
-                  <h3>Built for the people who needed it most</h3>
-                  <p>The feedback that meant the most came unprompted, in messages from colleagues after launch:</p>
+                  <h3>The impact of Rollodex</h3>
+                  <p>
+                    Although still in its early stages, Rollodex has already made a significant impact on the
+                    Communication Branch, being used by developers and content creators to find the correct acronyms for
+                    their work.
+                    <br /><br />
+                    During my time working on the project, Rollodex was able to fill the gap of outdated PDFs and provide
+                    a secure and up-to-date way to find the correct acronyms for their work. The feedback that meant the
+                    most came unprompted, in messages from colleagues after launch:
+                  </p>
                 </div>
                 <img
                   className="greyborder full aspect-16/9 object-contain"
@@ -247,8 +269,13 @@ export default function Page() {
                 <div className="flex flex-col gap-4">
                   <p className="header !mb-0" id="conclusion">Conclusion</p>
                   <div className="section-copy">
-                    <h3>What Rollodex changed</h3>
-                    <p>This project was my first time leadi</p>
+                    <h3>Conclusion</h3>
+                    <p>
+                      This project was my first time leading a project from ideation to development. While still a small
+                      project, it was a great learning experience to go beyond the product and also understand how
+                      Rollodex fit within the existing systems of the Communication Branch, and how it could be
+                      integrated into those systems.
+                    </p>
                   </div>
                 </div>
               </div>
