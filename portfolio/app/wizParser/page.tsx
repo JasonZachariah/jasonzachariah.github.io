@@ -45,6 +45,16 @@ export default function Page() {
                 <h1>Wiz Parser</h1>
                 <h2>A design system to reduce developers&apos; headaches.</h2>
               </div>
+              <div className="flex flex-col gap-4" id="context">
+                <p className="header !mb-0">Context</p>
+                <div className="flex flex-col gap-4 content-width">
+                  <p className="quote-lg">
+                    Wiz Parser, an online teaching platform, used AI-generated elements that were then copied and pasted
+                    into the codebase, creating a lot of inconsistency and bugs in the codebase, and a lot of time was
+                    spent on reprompting the AI to generate new elements.
+                  </p>
+                </div>
+              </div>
               <img className="image2 greyborder full aspect-16/9 object-contain" src="/images/wizparser/Header.gif" alt="Wiz Parser header" />
               <div className="flex flex-col gap-4 md:flex-row md:justify-between full [&_p]:!mb-0">
                 <div>
@@ -64,16 +74,6 @@ export default function Page() {
                     <b>Tools & Skills:</b>
                   </p>
                   <p>Figma, User Research, User Testing, JSON File Systems</p>
-                </div>
-              </div>
-              <div className="flex flex-col gap-4" id="context">
-                <p className="header !mb-0">Context</p>
-                <div className="flex flex-col gap-4 content-width">
-                  <p className="quote-lg">
-                    Wiz Parser, an online teaching platform, used AI-generated elements that were then copied and pasted
-                    into the codebase, creating a lot of inconsistency and bugs in the codebase, and a lot of time was
-                    spent on reprompting the AI to generate new elements.
-                  </p>
                 </div>
               </div>
             </div>

@@ -39,6 +39,15 @@ export default function Page() {
                 <h1>Rollodex</h1>
                 <h2>A universal acronym directory for the Ministry of Education</h2>
               </div>
+              <div className="flex flex-col gap-4" id="context">
+                <p className="header !mb-0">Context</p>
+                <div className="flex flex-col gap-4 content-width">
+                  <p className="quote-lg">
+                    The Communication Branch of the Ministry of Education needed one way to update and use acronyms,
+                    because scattered lists were leaving staff with siloed, inconsistent information.
+                  </p>
+                </div>
+              </div>
               <img
                 className="image2 greyborder full aspect-16/9 object-contain"
                 src="/images/rollodex/rollodex_header.png"
@@ -64,12 +73,15 @@ export default function Page() {
                   <p>User Research, Design Engineering, Supabase, React+Vite</p>
                 </div>
               </div>
-              <div className="flex flex-col gap-4" id="context">
-                <p className="header !mb-0">Context</p>
-                <div className="flex flex-col gap-4 content-width">
-                  <p className="quote-lg">
-                    The Communication Branch of the Ministry of Education needed one way to update and use acronyms,
-                    because scattered lists were leaving staff with siloed, inconsistent information.
+            </div>
+            <div className="flex flex-col gap-4" id="problem">
+              <p className="header !mb-0">Problem</p>
+              <div className="flex flex-col gap-8">
+                <div className="section-copy">
+                  <h3>Scattered lists of acronyms were leaving staff with siloed, inconsistent information</h3>
+                   
+                  <p>
+                    The branch I worked in had an issue within our workflow: the information we needed to use was scattered across multiple sources, making it difficult to find the correct acronyms for our work. This was a problem because it was time-consuming and frustrating for staff to have to search through multiple sources to find the correct information, and to properly publish goverment communications.
                   </p>
                 </div>
               </div>

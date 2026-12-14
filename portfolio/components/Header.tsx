@@ -6,7 +6,7 @@ const links = [
   { href: "./", label: "Projects" },
   { href: "./archive", label: "Archive" },
   {
-    href: "https://drive.google.com/file/d/1dYPKVENDlAFRUzEPWyE4Pw8uElywU83K/view?usp=sharing",
+    href: "https://drive.google.com/file/d/1fXHsuQ4f6jv06DHx8FnZNu7oMVsNL0cm/view?usp=sharing",
     label: "Resume",
     external: true,
   },

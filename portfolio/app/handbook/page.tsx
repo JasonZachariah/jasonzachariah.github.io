@@ -41,6 +41,15 @@ export default function Page() {
                 <h1>DESNbook</h1>
                 <h2>Concept for an all-in-one dashboard that allows design students to plan their degrees.</h2>
               </div>
+              <div className="flex flex-col gap-4" id="context">
+                <p className="header !mb-0">Context</p>
+                <div className="flex flex-col gap-4 content-width">
+                  <p className="quote-lg">
+                    Planning a DESN degree meant mapping a 120-credit program by hand, pulling requirements from several
+                    places, and checking again and again that nothing was missing.
+                  </p>
+                </div>
+              </div>
               <video className="image2 greyborder full aspect-16/9 object-contain" preload="auto" autoPlay loop muted playsInline>
                 <source src="/images/handbook/addandfilterfinal.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
@@ -63,15 +72,6 @@ export default function Page() {
                     <b>Tools & Skills:</b>
                   </p>
                   <p>Figma, Jitter, User Research, User Testing</p>
-                </div>
-              </div>
-              <div className="flex flex-col gap-4" id="context">
-                <p className="header !mb-0">Context</p>
-                <div className="flex flex-col gap-4 content-width">
-                  <p className="quote-lg">
-                    Planning a DESN degree meant mapping a 120-credit program by hand, pulling requirements from several
-                    places, and checking again and again that nothing was missing.
-                  </p>
                 </div>
               </div>
             </div>

@@ -16,7 +16,7 @@ export default function ImageDetails({
   const isVideo = image.endsWith(".mp4");
 
   return (
-    <div className={`mx-auto flex w-full flex-row items-center gap-8 py-4 ${className}`}>
+    <div className={`mx-auto  flex w-full flex-col md:flex-row items-center gap-8 py-4 ${className}`}>
       <div className="w-full">
         {isVideo ? (
           <video

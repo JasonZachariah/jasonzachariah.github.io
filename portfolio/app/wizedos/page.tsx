@@ -38,6 +38,18 @@ export default function Page() {
                 <h1>WizEdOS</h1>
                 <h2>A redesign for the WizEdOS platform</h2>
               </div>
+              <div className="flex flex-col gap-4" id="context">
+                <p className="header !mb-0">Context</p>
+                <div className="flex flex-col gap-4 content-width">
+                  <p className="quote-lg">
+                    <a className="underlinelink" href="https://www.wizedos.com/">
+                      WizEdOS
+                    </a>
+                    , an all-in-one learning platform for STEM educators, needed a visual refresh because the site failed
+                    to communicate the value of the service and was out of step with where the product needed to go.
+                  </p>
+                </div>
+              </div>
               <video className="image2 greyborder full aspect-16/9 object-contain" preload="auto" autoPlay muted playsInline>
                 <source src="/images/wizedos/Header.mp4" type="video/mp4" />
               </video>
@@ -59,18 +71,6 @@ export default function Page() {
                     <b>Tools & Skills:</b>
                   </p>
                   <p>Figma, Jitter, Webflow</p>
-                </div>
-              </div>
-              <div className="flex flex-col gap-4" id="context">
-                <p className="header !mb-0">Context</p>
-                <div className="flex flex-col gap-4 content-width">
-                  <p className="quote-lg">
-                    <a className="underlinelink" href="https://www.wizedos.com/">
-                      WizEdOS
-                    </a>
-                    , an all-in-one learning platform for STEM educators, needed a visual refresh because the site failed
-                    to communicate the value of the service and was out of step with where the product needed to go.
-                  </p>
                 </div>
               </div>
             </div>
