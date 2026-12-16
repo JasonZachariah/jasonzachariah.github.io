@@ -83,7 +83,13 @@ export default function Page() {
                   <p>
                     The branch I worked in had an issue within our workflow: the information we needed to use was scattered across multiple sources, making it difficult to find the correct acronyms for our work. This was a problem because it was time-consuming and frustrating for staff to have to search through multiple sources to find the correct information, and to properly publish goverment communications.
                   </p>
+                 
                 </div>
+                <img
+                  className="greyborder full aspect-16/9 object-contain"
+                  src="/images/rollodex/pastversions.png"
+                  alt="Past versions of Rollodex"
+                />
               </div>
             </div>
 
@@ -152,7 +158,7 @@ export default function Page() {
                 </div>
                 <img
                   className="greyborder full aspect-16/9 object-contain"
-                  src="/images/rollodex/pastversions.png"
+                  src="/images/rollodex/rollodex_audit.png"
                   alt="Three past solutions for acronym management: an internal list, a vibe-coded tracker and a PDF glossary"
                 />
                 <div className="flex flex-col gap-4 [&_p]:!mb-0">
