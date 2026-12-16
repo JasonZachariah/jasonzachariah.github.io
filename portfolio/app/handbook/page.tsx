@@ -37,6 +37,10 @@ export default function Page() {
 
           <div id="project-content" className="project-content mt-4 flex w-full flex-col gap-16">
             <div className="child flex flex-col gap-4">
+              <video className="image2 greyborder full aspect-16/9 object-contain" preload="auto" autoPlay loop muted playsInline>
+                <source src="/images/handbook/addandfilterfinal.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
               <div className="flex flex-col gap-2 full">
                 <h1>DESNbook</h1>
                 <h2>Concept for an all-in-one dashboard that allows design students to plan their degrees.</h2>
@@ -50,10 +54,6 @@ export default function Page() {
                   </p>
                 </div>
               </div>
-              <video className="image2 greyborder full aspect-16/9 object-contain" preload="auto" autoPlay loop muted playsInline>
-                <source src="/images/handbook/addandfilterfinal.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
               <div className="flex flex-col gap-4 md:flex-row md:justify-between full [&_p]:!mb-0">
                 <div>
                   <p>
@@ -367,9 +367,9 @@ export default function Page() {
                 <p className="header whitespace-nowrap">PREVIOUS: </p>
                 <h3>WizEdOS</h3>
               </a>
-              <a href="/octobud" className="pagelink px-2 py-1">
+              <a href="/rollodex" className="pagelink px-2 py-1">
                 <p className="header whitespace-nowrap">NEXT: </p>
-                <h3>Octobud</h3>
+                <h3>Rollodex</h3>
               </a>
             </div>
           </div>

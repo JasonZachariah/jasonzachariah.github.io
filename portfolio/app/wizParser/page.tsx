@@ -41,6 +41,7 @@ export default function Page() {
 
           <div id="project-content" className="project-content mt-4 flex w-full flex-col gap-16">
             <div className="child flex flex-col gap-4">
+              <img className="image2 greyborder full aspect-16/9 object-contain" src="/images/wizparser/Header.gif" alt="Wiz Parser header" />
               <div className="flex flex-col gap-2 full">
                 <h1>Wiz Parser</h1>
                 <h2>A design system to reduce developers&apos; headaches.</h2>
@@ -55,7 +56,6 @@ export default function Page() {
                   </p>
                 </div>
               </div>
-              <img className="image2 greyborder full aspect-16/9 object-contain" src="/images/wizparser/Header.gif" alt="Wiz Parser header" />
               <div className="flex flex-col gap-4 md:flex-row md:justify-between full [&_p]:!mb-0">
                 <div>
                   <p>
@@ -312,9 +312,9 @@ export default function Page() {
 
             <div className="header-border"></div>
             <div className="flex flex-col md:flex-row justify-between gap-4 full">
-              <a href="/octobud" className="pagelink px-2 py-1">
+              <a href="/rollodex" className="pagelink px-2 py-1">
                 <p className="header whitespace-nowrap">PREVIOUS: </p>
-                <h3>Octobud</h3>
+                <h3>Rollodex</h3>
               </a>
               <a href="/wizedos" className="pagelink px-2 py-1">
                 <p className="header whitespace-nowrap">NEXT: </p>

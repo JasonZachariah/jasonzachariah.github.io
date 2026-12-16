@@ -34,6 +34,9 @@ export default function Page() {
 
           <div id="project-content" className="project-content mt-4 flex w-full flex-col gap-16">
             <div className="child flex flex-col gap-4">
+              <video className="image2 greyborder full aspect-16/9 object-contain" preload="auto" autoPlay muted playsInline>
+                <source src="/images/wizedos/Header.mp4" type="video/mp4" />
+              </video>
               <div className="flex flex-col gap-2 full">
                 <h1>WizEdOS</h1>
                 <h2>A redesign for the WizEdOS platform</h2>
@@ -50,9 +53,6 @@ export default function Page() {
                   </p>
                 </div>
               </div>
-              <video className="image2 greyborder full aspect-16/9 object-contain" preload="auto" autoPlay muted playsInline>
-                <source src="/images/wizedos/Header.mp4" type="video/mp4" />
-              </video>
               <div className="flex flex-col gap-4 md:flex-row md:justify-between full [&_p]:!mb-0">
                 <div>
                   <p>

@@ -35,6 +35,11 @@ export default function Page() {
 
           <div id="project-content" className="project-content mt-4 flex w-full flex-col gap-16">
             <div className="child flex flex-col gap-4">
+              <img
+                className="image2 greyborder full aspect-16/9 object-contain"
+                src="/images/rollodex/rollodex_header.png"
+                alt="Rollodex header"
+              />
               <div className="flex flex-col gap-2 full">
                 <h1>Rollodex</h1>
                 <h2>A universal acronym directory for the Ministry of Education</h2>
@@ -48,11 +53,6 @@ export default function Page() {
                   </p>
                 </div>
               </div>
-              <img
-                className="image2 greyborder full aspect-16/9 object-contain"
-                src="/images/rollodex/rollodex_header.png"
-                alt="Rollodex header"
-              />
               <div className="flex flex-col gap-4 md:flex-row md:justify-between full [&_p]:!mb-0">
                 <div>
                   <p>
