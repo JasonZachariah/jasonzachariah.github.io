@@ -67,23 +67,23 @@ export default function Page() {
            
               <div className="work-exp pt-4">
                 <p className="header">My Experience</p>
-                <div className="work-exp-row header-border">
+                <div className=" flex flex-col md:flex-row justify-between header-border">
                   <h3>Student Ambassador @ Adobe</h3>
                   <h4 className="work-exp-date">Sep 2026–Present</h4>
                 </div>
-                <div className="work-exp-row header-border">
+                <div className=" flex flex-col md:flex-row justify-between header-border">
                   <h3>Web Developer @ Ministry of Education</h3>
                   <h4 className="work-exp-date">May 2026–Sep 2026</h4>
                 </div>
-                <div className="work-exp-row header-border">
+                <div className=" flex flex-col md:flex-row justify-between header-border">
                   <h3>UX/UI Designer @ WizRobotics</h3>
                   <h4 className="work-exp-date">Jul 2025–May 2026</h4>
                 </div>
-                <div className="work-exp-row header-border">
+                <div className=" flex flex-col md:flex-row justify-between header-border">
                   <h3>Graphic Designer @ York ESports</h3>
                   <h4 className="work-exp-date">Sep 2024–Jun 2025</h4>
                 </div>
-                <div className="work-exp-row header-border">
+                  <div className=" flex flex-col md:flex-row justify-between header-border">
                   <h3>Design Intern @ NVISION</h3>
                   <h4 className="work-exp-date">Jan 2022–Jun 2022</h4>
                 </div>
@@ -91,6 +91,7 @@ export default function Page() {
             </div>
           </div>
           <div className="w-full grid grid-cols-1 lg:grid-cols-1 gap-4 my-8">
+            <Card title="A dynamic brand for 76 design students to showcase their work" description="" tags={["YORK UNIVERSITY", "2026"]} image="/images/rendezvous/Rendezvous_Thumbnail.mp4" link="/rendezvous" locked  = {true} />
                <Card title="Creating a universal acronym directory for the Ministry of Education" description="" tags={["MINISTRY OF EDUCATION", "2026"]} image="/images/rollodex/rollodex_header.png" link="/rollodex" />
             <Card title="A unified design system for faster development times for AI" description="" tags={["WIZROBOTICS", "2025"]} image="/images/wizparser/Header.gif" link="/wizParser" />
             <Card title="An all-in-one dashboard for design students to plan their degrees." description="" tags={["PERSONAL PROJECT", "2025"]} image="/images/handbook/addcoursesfilter.mp4" link="/handbook" />
