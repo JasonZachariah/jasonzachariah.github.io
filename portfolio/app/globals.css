@@ -35,7 +35,7 @@
   --accent-1: lch(41.33% 96.71 301.26);
   --accent-3: oklch(0.88 0.17 98);
 
-  --accent-1-muted: oklch(0.94 0.06 302);
+  --accent-1-muted: oklch(93.535% 0.03084 271.714);
 
   --color-1: var(--neutral-800);
   --color-2: var(--neutral-600);
@@ -153,7 +153,7 @@ h1 {
   letter-spacing: var(--h1-letter-spacing);
 }
 
-h2, h2>a {
+h2 {
   color: var(--color-1);
   font-family: var(--header-font-family);
   font-size: var(--h2-size);
@@ -163,7 +163,7 @@ h2, h2>a {
   text-decoration: none;
 }
 
-h3, h3>a {
+h3{
   text-wrap: pretty;
   color: var(--color-1);
   font-family: var(--base-font-family);
@@ -174,8 +174,7 @@ h3, h3>a {
   text-decoration: none;
 }
 
-h4,
-h4>a {
+h4{
   color: var(--color-2);
   display: inline-block;
   font-family: var(--header-font-family);
@@ -189,8 +188,7 @@ h4>a {
 }
 
 p.header,
-.header,
-.header > a {
+.header {
   color: var(--color-2);
   display: inline-block;
   font-family: var(--header-font-family);
@@ -541,10 +539,22 @@ ol li::marker {
   box-shadow: 0 0 0 2px var(--neutral-100);
 }
 
+a {
+  text-decoration: underline;
+  text-decoration-color: var(--accent-1);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+color: var(--accent-1);
+}
+
 .parent a {
   display: block;
+  text-decoration: none;
   border-radius: var(--radius-card-lg);
-  text-decoration-line: underline;
+  
 
   color: inherit;
 }
@@ -704,20 +714,8 @@ ol li::marker {
   }
 }
 
-a,
-a.pagelink {
-  font: inherit;
-  letter-spacing: inherit;
-  color: inherit;
 
 
-  text-underline-offset: 0.18em;
-}
-
-.pagelink {
-  text-decoration-line: underline;
-
-}
 
 .site-header {
   position: relative;
@@ -848,7 +846,3 @@ footer.container > div > p {
   margin: 0;
 }
 
-footer p,
-footer a {
-  color: var(--color-2);
-}

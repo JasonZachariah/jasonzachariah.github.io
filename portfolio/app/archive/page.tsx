@@ -22,7 +22,9 @@ const archiveMedia = [
   "/images/archive/BacktoSchool_Kindergarten.mp4",
   "/images/archive/OntarioMuseumDay.png",
   "/images/archive/Ponyboy.mp4",
+  "/images/archive/reforma_demo.mp4",
   "/images/archive/Ontario_LibraryAnimation.mp4",
+  
 ];
 
 export default function Archive() {
