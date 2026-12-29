@@ -94,7 +94,7 @@ export default function Page() {
                  <Card title="Creating a universal acronym directory for the Ministry of Education" description="" tags={["MINISTRY OF EDUCATION", "2026"]} image="/images/rollodex/rollodex_header.png" link="/rollodex" />
             <Card title="A unified design system for faster development times for AI" description="" tags={["WIZROBOTICS", "2025"]} image="/images/wizparser/Header.gif" link="/wizParser" />
             <Card title="An all-in-one dashboard for design students to plan their degrees." description="" tags={["PERSONAL PROJECT", "2025"]} image="/images/handbook/addcoursesfilter.mp4" link="/handbook" />
-            <Card title="A dynamic brand for 76 design students to showcase their work" description="" tags={["YORK UNIVERSITY", "2026"]} image="images\rendezvous\Renedevous_Thumbnail.mp4" link="/rendezvous"  locked  = {true}/>
+            <Card title="A dynamic brand for 75 design students to showcase their work" description="" tags={["YORK UNIVERSITY", "2026"]} image="images\rendezvous\Renedevous_Thumbnail.mp4" link="/rendezvous"  locked  = {true}/>
             {/* <Card title="Refining brand identity to optimize website content layout." description="" tags={["WIZROBOTICS", "2025"]} image="/images/wizedos/wizedosheader.png" link="/wizedos" /> */}
           </div>
         </div>
