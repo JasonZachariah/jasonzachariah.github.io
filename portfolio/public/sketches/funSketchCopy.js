@@ -75,7 +75,7 @@
     var squareSize;
     var color1;
     var color2;
-    var myFont = "pp-sans-rounded";
+    var myFont = "sans-serif";
 
     window.preload = function () {
       sentiment = ml5.sentiment("MovieReviews");

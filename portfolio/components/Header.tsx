@@ -43,7 +43,7 @@ export default function Header() {
       <div className="nav-bar-inner flex w-full items-center justify-between py-4">
         <a href="./" className="flex items-center gap-4" aria-label="Home">
           <span className="site-logo" aria-hidden="true" />
-          <p style={{ fontFamily: "var(--font-pp-sans-rounded)" }}>Jason Zachariah</p>
+          <p>Jason Zachariah</p>
         </a>
 
         <button
